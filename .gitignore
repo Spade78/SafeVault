@@ -1,0 +1,10 @@
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
